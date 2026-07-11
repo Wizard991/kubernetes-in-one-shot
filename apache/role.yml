@@ -5,6 +5,6 @@ metadata:
   namespace: apache
 rules:
   - apiGroups: ["", "apps","rbac.authorization.k8s.io","batch"]
-    resources: ["pods", "deployments", "services", "hpa"]
+    resources: ["pods", "deployments", "services", "hpa", "hpa"]
     verbs: ["get", "apply", "delete", "list"]
 

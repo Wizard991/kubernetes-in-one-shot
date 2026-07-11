@@ -4,6 +4,7 @@ metadata:
   name: apache-vpa
   namespace: apache
 
+    
 spec:
   targetRef:
     name: apache-deployment
